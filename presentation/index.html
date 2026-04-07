@@ -86,6 +86,37 @@
             </ul>
           </div>
         </div>
+
+        <div class="visual-block">
+          <h3>Irrigation concept visual</h3>
+          <div class="greenhouse-diagram">
+            <div class="greenhouse-diagram__label greenhouse-diagram__label--x">X axis — traverse along greenhouse</div>
+            <div class="greenhouse-diagram__frame">
+              <div class="greenhouse-diagram__boom-track"></div>
+              <div class="greenhouse-diagram__carriage">
+                <div class="greenhouse-diagram__head"></div>
+              </div>
+              <div class="greenhouse-diagram__rows">
+                <div class="greenhouse-diagram__row">
+                  <span class="sensor dry"></span><span class="sensor"></span><span class="sensor dry"></span><span class="sensor"></span>
+                </div>
+                <div class="greenhouse-diagram__row">
+                  <span class="sensor"></span><span class="sensor"></span><span class="sensor dry"></span><span class="sensor"></span>
+                </div>
+                <div class="greenhouse-diagram__row">
+                  <span class="sensor"></span><span class="sensor dry"></span><span class="sensor"></span><span class="sensor"></span>
+                </div>
+              </div>
+              <div class="greenhouse-diagram__label-y">Y axis — boom position across rows</div>
+              <div class="greenhouse-diagram__label-z">Z axis — boom height over crop</div>
+            </div>
+            <div class="greenhouse-diagram__legend">
+              <span><i class="dot dot--dry"></i>Dry zone</span>
+              <span><i class="dot dot--normal"></i>Normal moisture</span>
+              <span><i class="dot dot--head"></i>Irrigation head / target area</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -162,6 +193,35 @@
             </ol>
           </div>
         </div>
+
+        <div class="visual-block">
+          <h3>Engineering workflow</h3>
+          <div class="workflow-diagram">
+            <div class="workflow-step">
+              <span class="workflow-step__num">1</span>
+              <strong>System requirements</strong>
+              <p>Greenhouse size, axis travel, load, speed and duty cycle</p>
+            </div>
+            <div class="workflow-arrow">→</div>
+            <div class="workflow-step">
+              <span class="workflow-step__num">2</span>
+              <strong>ctrlX Configurator</strong>
+              <p>Select servo drives and MS2N motors based on motion requirements</p>
+            </div>
+            <div class="workflow-arrow">→</div>
+            <div class="workflow-step">
+              <span class="workflow-step__num">3</span>
+              <strong>ctrlX CORE + PLC + Motion</strong>
+              <p>Prototype the control logic on ctrlX CORE Virtual</p>
+            </div>
+            <div class="workflow-arrow">→</div>
+            <div class="workflow-step">
+              <span class="workflow-step__num">4</span>
+              <strong>Live prototype</strong>
+              <p>Python interacts with exported PLC symbols through the Data Layer API</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -192,12 +252,26 @@
             </ul>
           </div>
         </div>
-        <div class="architecture">
-          <div class="architecture__box">Python supervisor</div>
+        <div class="architecture architecture--detailed">
+          <div class="architecture__box">
+            <strong>Python supervisor</strong>
+            <span>Simulates irrigation logic and issues control commands</span>
+          </div>
           <div class="architecture__arrow">→</div>
-          <div class="architecture__box">ctrlX Data Layer API</div>
+          <div class="architecture__box">
+            <strong>ctrlX Data Layer API</strong>
+            <span>Authentication, browse, read and write of exported PLC symbols</span>
+          </div>
           <div class="architecture__arrow">→</div>
-          <div class="architecture__box">PLC / Motion program</div>
+          <div class="architecture__box">
+            <strong>PLC / Motion program</strong>
+            <span>MotionProg booleans trigger controller-resident motion logic</span>
+          </div>
+          <div class="architecture__arrow">→</div>
+          <div class="architecture__box">
+            <strong>X / Y / Z motion concept</strong>
+            <span>Physical motion concept for moving the irrigation head to target zones</span>
+          </div>
         </div>
       </div>
     </section>
@@ -229,6 +303,24 @@
               <li>Concrete customer success example</li>
             </ul>
           </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <p class="product-card__label">Primary focus</p>
+            <h3>ctrlX + MS2N motion stack</h3>
+            <p>Selected for precise, repeatable motion control in the greenhouse boom irrigator concept.</p>
+          </article>
+          <article class="product-card">
+            <p class="product-card__label">Second focus</p>
+            <h3>Smart Function Kit Pressing</h3>
+            <p>A modular, application-led product that shows how motion and control can be packaged for real manufacturing use.</p>
+          </article>
+          <article class="product-card">
+            <p class="product-card__label">Case example</p>
+            <h3>Moccamaster success story</h3>
+            <p>A memorable example of practical manufacturing value, with just enough coffee relevance to make it stick.</p>
+          </article>
         </div>
       </div>
     </section>

@@ -183,6 +183,226 @@ strong {
   color: white;
 }
 
+.visual-block {
+  margin-top: 2rem;
+}
+
+.greenhouse-diagram {
+  padding: 1.5rem;
+  background: rgba(30, 41, 59, 0.55);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+}
+
+.greenhouse-diagram__label {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 0.85rem;
+}
+
+.greenhouse-diagram__frame {
+  position: relative;
+  padding: 2rem 1.5rem 3.5rem 1.5rem;
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.6), rgba(2, 6, 23, 0.85));
+  overflow: hidden;
+}
+
+.greenhouse-diagram__boom-track {
+  height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #64748b, #cbd5e1);
+  margin-bottom: 2rem;
+}
+
+.greenhouse-diagram__carriage {
+  position: absolute;
+  top: 1.45rem;
+  left: 60%;
+  width: 90px;
+  height: 120px;
+  border-left: 4px solid #60a5fa;
+  display: flex;
+  justify-content: center;
+}
+
+.greenhouse-diagram__head {
+  position: absolute;
+  bottom: 6px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 0 10px rgba(56, 189, 248, 0.12);
+}
+
+.greenhouse-diagram__rows {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.greenhouse-diagram__row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+}
+
+.sensor {
+  display: block;
+  height: 54px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(34, 197, 94, 0.18), rgba(34, 197, 94, 0.08));
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  position: relative;
+}
+
+.sensor::after {
+  content: '';
+  position: absolute;
+  inset: 16px;
+  border-radius: 999px;
+  background: rgba(34, 197, 94, 0.75);
+}
+
+.sensor.dry {
+  border-color: rgba(248, 113, 113, 0.35);
+  background: linear-gradient(180deg, rgba(248, 113, 113, 0.15), rgba(248, 113, 113, 0.06));
+}
+
+.sensor.dry::after {
+  background: rgba(248, 113, 113, 0.9);
+}
+
+.greenhouse-diagram__label-y,
+.greenhouse-diagram__label-z {
+  position: absolute;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.greenhouse-diagram__label-y {
+  right: 1rem;
+  top: 4.2rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.greenhouse-diagram__label-z {
+  left: 62%;
+  top: 4.7rem;
+}
+
+.greenhouse-diagram__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 0.45rem;
+}
+
+.dot--dry { background: #f87171; }
+.dot--normal { background: #22c55e; }
+.dot--head { background: #38bdf8; }
+
+.workflow-diagram {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.workflow-step,
+.product-card {
+  padding: 1.25rem;
+  background: rgba(30, 41, 59, 0.75);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.workflow-step p,
+.product-card p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.workflow-step__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(96, 165, 250, 0.15);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  margin-bottom: 0.8rem;
+  color: white;
+  font-weight: 700;
+}
+
+.workflow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-2);
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.architecture--detailed .architecture__box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 190px;
+  flex: 1 1 190px;
+}
+
+.architecture--detailed .architecture__box span {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 400;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.product-card__label {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-size: 0.78rem;
+  margin-bottom: 0.6rem;
+}
+
+@media (max-width: 1000px) {
+  .workflow-diagram {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-arrow {
+    transform: rotate(90deg);
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 800px) {
   .two-col {
     grid-template-columns: 1fr;
@@ -195,5 +415,14 @@ strong {
   .architecture {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .greenhouse-diagram__carriage {
+    left: 55%;
+  }
+
+  .greenhouse-diagram__label-z {
+    left: 52%;
+    top: 5rem;
   }
 }
