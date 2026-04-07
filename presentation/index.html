@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zach Bosch Rexroth Presentation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">Bosch Rexroth Internship Presentation</p>
+      <h1>Zach Slater</h1>
+      <p class="hero__subtitle">
+        2nd year Integrated Mechanical and Electrical Engineering student at Bath,
+        motivated by automation, collaboration, and practical engineering.
+      </p>
+      <nav class="hero__nav">
+        <a href="#intro">Introduction</a>
+        <a href="#irrigation">Irrigation Project</a>
+        <a href="#solid-mechanics">Solid Mechanics</a>
+        <a href="#ctrlx">ctrlX Focus</a>
+        <a href="#demo">Live Prototype</a>
+        <a href="#pressing">Smart Function Kit</a>
+        <a href="#internship">Internship</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro" class="section">
+      <div class="section__inner">
+        <p class="section__label">1. Introduction</p>
+        <h2>Who is Zach?</h2>
+        <div class="grid two-col">
+          <div>
+            <p>
+              I’m a second-year Integrated Mechanical and Electrical Engineering student at Bath.
+              The two things that consistently motivate me are <strong>automation</strong> and
+              <strong>collaboration</strong>: I enjoy building systems that do something useful in
+              the real world, and I tend to do my best work when I’m solving problems as part of a team.
+            </p>
+            <p>
+              Outside coursework, I’ve been experimenting with small automation projects using
+              Arduino, ESP32 and Raspberry Pi devices. I’m most engaged when engineering moves from
+              theory into something tangible, testable and useful.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Core themes</h3>
+            <ul>
+              <li>Automation</li>
+              <li>Collaboration</li>
+              <li>Practical problem-solving</li>
+              <li>Real-world engineering applications</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="irrigation" class="section section--alt">
+      <div class="section__inner">
+        <p class="section__label">2. Focus Project</p>
+        <h2>Home Irrigation Prototype</h2>
+        <div class="grid two-col">
+          <div>
+            <p>
+              One project that captures both my interest in automation and collaboration was a home
+              irrigation prototype. We built a simple system where soil moisture sensors were read by an
+              ESP32, and the controller switched a pump on and off depending on moisture thresholds.
+            </p>
+            <p>
+              The challenge was getting the sensing side to behave reliably, which made it a useful lesson
+              in the gap between a concept working on paper and a system working in the real world.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Project elements</h3>
+            <ul>
+              <li>Soil moisture sensors</li>
+              <li>ESP32 microcontroller</li>
+              <li>Water pump control</li>
+              <li>Threshold-based automation logic</li>
+              <li>Sensor reliability and debugging</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solid-mechanics" class="section">
+      <div class="section__inner">
+        <p class="section__label">3. Academic Strength</p>
+        <h2>Solid Mechanics and How I Learn Best</h2>
+        <div class="grid two-col">
+          <div>
+            <p>
+              A module I particularly enjoyed and performed strongly in was <strong>Solid Mechanics</strong>.
+              What made it click for me was seeing how the theory connected to real engineering situations.
+            </p>
+            <p>
+              I understand concepts best when I can tie them back to a real application and then work from
+              that practical example back to first principles. That way of learning has shaped how I approach
+              engineering problems more generally.
+            </p>
+          </div>
+          <div class="quote-card">
+            <blockquote>
+              “I understand concepts best when I can tie them back to a real application and then work
+              from that practical example back to first principles.”
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-rexroth" class="section section--alt">
+      <div class="section__inner">
+        <p class="section__label">4. Why Bosch Rexroth</p>
+        <h2>Why this fits</h2>
+        <p>
+          Bosch Rexroth stood out to me because it sits exactly in the area I find most interesting:
+          the point where automation, motion, and practical engineering come together to solve real
+          industrial problems.
+        </p>
+        <div class="pill-row">
+          <span class="pill">Automation</span>
+          <span class="pill">Motion control</span>
+          <span class="pill">Practical engineering</span>
+          <span class="pill">Real industrial applications</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="ctrlx" class="section">
+      <div class="section__inner">
+        <p class="section__label">5–6. Product Focus + Engineering Workflow</p>
+        <h2>ctrlX Servo Drives, MS2N Motors, and ctrlX Configurator</h2>
+        <div class="grid two-col">
+          <div>
+            <p>
+              For this exercise I focused first on Bosch Rexroth’s ctrlX automation ecosystem,
+              specifically the servo drives and MS2N motors, because they sit at the heart of precise
+              motion control. For a system like a greenhouse boom irrigator, accurate and repeatable
+              movement is essential, so this felt like the right place to start.
+            </p>
+            <p>
+              I wanted to go beyond simply talking about automation and actually use Bosch Rexroth tooling
+              in the way an applications engineer would. So I used ctrlX Configurator to work from a set
+              of greenhouse motion requirements towards a hardware selection for the servo drives and motors
+              needed for the system.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Configurator workflow</h3>
+            <ol>
+              <li>Define greenhouse dimensions and axis requirements</li>
+              <li>Set travel, speed, acceleration and duty cycle</li>
+              <li>Select suitable servo drives and motors</li>
+              <li>Use the output as a proposed motion hardware set</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section section--alt">
+      <div class="section__inner">
+        <p class="section__label">7. Live Prototype</p>
+        <h2>Python + ctrlX + Motion</h2>
+        <div class="grid two-col">
+          <div>
+            <p>
+              To complement the hardware selection side, I also built a simple software prototype showing
+              how supervisory logic can interact with controller-resident motion logic. Using Python and the
+              ctrlX Data Layer API, I was able to read and write PLC symbols exposed from the motion program.
+            </p>
+            <p>
+              This demonstrates the integration path between higher-level software and lower-level motion control.
+              It is presented as a working prototype rather than a finished industrial system.
+            </p>
+          </div>
+          <div class="card">
+            <h3>What has been proven</h3>
+            <ul>
+              <li>Authentication to ctrlX CORE Virtual</li>
+              <li>Browsing the PLC symbol tree</li>
+              <li>Reading exported PLC symbols</li>
+              <li>Writing booleans via the Data Layer API</li>
+              <li>Triggering the motion program from Python</li>
+            </ul>
+          </div>
+        </div>
+        <div class="architecture">
+          <div class="architecture__box">Python supervisor</div>
+          <div class="architecture__arrow">→</div>
+          <div class="architecture__box">ctrlX Data Layer API</div>
+          <div class="architecture__arrow">→</div>
+          <div class="architecture__box">PLC / Motion program</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pressing" class="section">
+      <div class="section__inner">
+        <p class="section__label">8–9. Second Product Focus</p>
+        <h2>Smart Function Kit Pressing + Moccamaster Example</h2>
+        <div class="grid two-col">
+          <div>
+            <p>
+              As a second product focus, I looked at the Smart Function Kit for pressing. What stood out to
+              me was how it packages motion, control and application functionality into a more accessible
+              solution for real manufacturing tasks.
+            </p>
+            <p>
+              I also looked at the Moccamaster success story as an example of where the Smart Function Kit for
+              pressing creates value in a real production environment. As someone who appreciates a good cup of
+              coffee, it was a memorable example, but more importantly it showed how a modular automation solution
+              can solve a practical manufacturing problem efficiently.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Why it matters</h3>
+            <ul>
+              <li>Broader view beyond one product family</li>
+              <li>Application-focused automation</li>
+              <li>Clear real-world manufacturing relevance</li>
+              <li>Concrete customer success example</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="internship" class="section section--alt">
+      <div class="section__inner">
+        <p class="section__label">10. Internship Expectations</p>
+        <h2>What I would hope to gain from an internship</h2>
+        <p>
+          What I would hope to gain from an internship at Bosch Rexroth is the chance to develop in exactly the
+          areas that motivate me most: automation, collaborative problem-solving, and practical engineering.
+          I’m particularly interested in learning how real applications are designed, specified, tested and
+          delivered, and in contributing as part of a team working on systems that have clear real-world value.
+        </p>
+        <div class="pill-row">
+          <span class="pill">Learn from experienced engineers</span>
+          <span class="pill">Work collaboratively</span>
+          <span class="pill">Build practical automation experience</span>
+          <span class="pill">Contribute to real projects</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
