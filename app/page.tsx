@@ -11,7 +11,7 @@ const projects = [
     title: "Bosch Rexroth — Placement Interview",
     eyebrow: "Industrial Automation · 2026",
     summary:
-      "An 11-slide deck arguing for ctrlX automation through a working irrigation demo built on Bosch Rexroth's open-source stack.",
+      "An 11-slide deck arguing for ctrlX automation through a working irrigation demo built on Bosch Rexroth's open-source stack. Outcome: placement offered, starts 6 July 2026.",
     tags: ["ctrlX CORE", "PLC", "Python", "MS2N servo", "Smart Function Kit"],
     href: "/portfolio/bosch-rexroth",
   },
@@ -157,10 +157,9 @@ export default function HomePage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-muted">Looking for</dt>
+                <dt className="text-muted">Up next</dt>
                 <dd className="font-medium text-ink">
-                  Summer 2026 placement in industrial automation, embedded
-                  systems or mechatronics
+                  Placement at Bosch Rexroth from 6 July 2026
                 </dd>
               </div>
             </dl>

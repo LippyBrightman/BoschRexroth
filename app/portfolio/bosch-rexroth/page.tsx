@@ -99,7 +99,11 @@ export default function BoschRexrothCaseStudy() {
             ← All projects
           </Link>
 
-          <p className="mt-10 text-xs font-semibold uppercase tracking-[0.28em] text-paper/60">
+          <div className="mt-10 inline-flex items-center gap-3 rounded-full border border-accent/40 bg-accent/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-paper">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            Outcome — placement offered. Starts 6 July 2026.
+          </div>
+          <p className="mt-6 text-xs font-semibold uppercase tracking-[0.28em] text-paper/60">
             Placement Interview · 9 April 2026 · Bosch Rexroth
           </p>
           <h1 className="mt-6 text-5xl font-medium leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
@@ -138,7 +142,7 @@ export default function BoschRexrothCaseStudy() {
                 Output
               </dt>
               <dd className="mt-2 text-base font-medium">
-                11-slide deck · live virtual-machine demo
+                11-slide deck · live virtual-machine demo · placement offer
               </dd>
             </div>
           </dl>
