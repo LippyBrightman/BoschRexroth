@@ -1,14 +1,23 @@
-# Bosch Rexroth Presentation
+# Zach Slater — personal portfolio site
 
-Draft presentation materials for Zach's Bosch Rexroth internship application.
+Personal site for Zach Slater (zs828@bath.ac.uk). Built with Next.js 16 (App Router) and Tailwind CSS 4. Deployed on Vercel.
 
-## Contents
-- `presentation-outline.md` — narrative outline and messaging notes
-- `presentation/index.html` — first draft of the presentation as a single-page website
-- `presentation/style.css` — styling for the presentation page
+## What's here
 
-## Next steps
-- Refine section copy into Zach's voice
-- Add visuals and diagrams
-- Add a demo page for the ctrlX / Python prototype
-- Deploy on Vercel for easy review
+- `app/` — Next.js routes
+  - `/` — home (CV-driven hero, featured project, education, experience, skills)
+  - `/portfolio` — project index
+  - `/portfolio/bosch-rexroth` — case study, with the full interview deck embedded
+- `public/decks/bosch-rexroth.html` — the original 1920×1080 React slide deck (11 slides), served as a static asset and embedded via iframe in the case study
+
+## Local development
+
+```bash
+pnpm install
+pnpm dev      # http://localhost:3000
+pnpm build    # production build
+```
+
+## Deployment
+
+Auto-deploys to Vercel on push to `main`.
