@@ -6,7 +6,7 @@ const projects = [
     eyebrow: "Industrial Automation · 2026",
     title: "Bosch Rexroth — Placement Interview",
     summary:
-      "An 11-slide pitch arguing for ctrlX automation through a working irrigation demo built on Bosch Rexroth's open-source stack — sized in the configurator, programmed in PLC Engineering, controlled from Python.",
+      "An 11-slide pitch arguing for ctrlX automation through a working irrigation demo built on Bosch Rexroth's open-source stack — sized in the configurator, programmed in PLC Engineering, controlled from Python. Outcome: placement offered, starting 6 July 2026.",
     tags: ["ctrlX CORE", "PLC", "Python", "MS2N servo", "Smart Function Kit"],
   },
 ];
